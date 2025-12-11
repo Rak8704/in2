@@ -1,0 +1,107 @@
+[11-May-2023 11:25:14 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 6
+[11-May-2023 11:25:25 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 6
+[12-May-2023 06:26:25 UTC] PHP Notice:  Undefined variable: spexcon in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:26:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/robotcoi/public_html/login.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:26:25 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:26:31 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:26:36 UTC] PHP Notice:  Undefined variable: spexcon in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:26:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/robotcoi/public_html/login.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:28:23 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:28:38 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:30:07 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:30:10 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:31:32 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:31:41 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:32:24 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:33:17 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:34:42 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:35:08 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:35:41 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:36:26 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:36:33 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:36:37 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:36:43 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:37:34 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:45:30 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:45:35 UTC] PHP Notice:  Undefined variable: spexcon in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/robotcoi/public_html/login.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:40 UTC] PHP Notice:  Undefined variable: spexcon in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/robotcoi/public_html/login.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:42 UTC] PHP Notice:  Undefined variable: spexcon in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/robotcoi/public_html/login.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:47 UTC] PHP Notice:  Undefined variable: spexcon in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/robotcoi/public_html/login.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/robotcoi/public_html/login.php on line 30
+[12-May-2023 06:45:50 UTC] PHP Notice:  Undefined index: login in /home/robotcoi/public_html/login.php on line 24
+[12-May-2023 06:46:12 UTC] PHP Parse error:  syntax error, unexpected '<', expecting end of file in /home/robotcoi/public_html/login.php on line 22
+[12-May-2023 07:08:53 UTC] PHP Parse error:  syntax error, unexpected 'card' (T_STRING), expecting ';' or ',' in /home/robotcoi/public_html/home.php on line 136
+[12-May-2023 07:13:31 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:13:31 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:13:31 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:15:00 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:15:00 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:15:00 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:15:24 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:15:24 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:15:24 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:15:54 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:15:54 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:15:54 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:16:29 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:16:29 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:16:29 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:16:39 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:16:39 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:16:39 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:17:04 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:17:04 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:17:04 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:17:11 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:17:11 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:17:11 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:17:16 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:17:16 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:17:16 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:18:30 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:18:30 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:18:30 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:18:51 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 154
+[12-May-2023 07:18:51 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 159
+[12-May-2023 07:18:51 UTC] PHP Notice:  Undefined variable: item_bala in /home/robotcoi/public_html/app-cards.php on line 164
+[12-May-2023 07:25:54 UTC] PHP Notice:  Undefined index: refcode in /home/robotcoi/public_html/register.php on line 5
+[12-May-2023 07:25:54 UTC] PHP Notice:  Undefined index: register in /home/robotcoi/public_html/register.php on line 7
+[12-May-2023 07:28:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:06:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:06:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:07:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:07:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:07:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:07:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:07:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:08:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:08:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:08:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:08:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:09:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:09:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:10:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:12:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:12:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
+[12-May-2023 17:12:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/robotcoi/public_html/app/config.php on line 4
